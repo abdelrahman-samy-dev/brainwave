@@ -45,7 +45,7 @@ This project serves as an excellent reference for developers looking to create m
 
 Explore the live version of Brainwave AI:
 
-🔗 [Brainwave AI Live Demo](https://brainwave-ai-showcase.netlify.app/) (Coming Soon)
+🔗 [Brainwave AI Live Demo](https://brainwave-xi-gray.vercel.app/)
 
 ## 📷 Screenshots
 
